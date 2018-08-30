@@ -1,0 +1,3 @@
+Welcome to the nima6158 wiki!
+nima bot line
+git clone https://github.com/Nadyatjia/AlphatJS
